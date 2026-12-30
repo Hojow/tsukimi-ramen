@@ -248,26 +248,8 @@
       margin-bottom: 2.5rem;
     }
 
-    /* ── VEGA TAG ── */
-    .vega-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      background: #2a5c2a;
-      color: #7ecb7e;
-      font-size: 0.6rem;
-      font-weight: 500;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      padding: 4px 8px;
-      border-radius: 2px;
-      border: 0.5px solid #4a9a4a;
-      margin-top: 0.4rem;
-    }
-    .vega-tag::before {
-      content: '🌿';
-      font-size: 0.65rem;
-    }
+    /* ── VEGA TAG ── (look comes from css/style.css) */
+    .vega-tag { margin-top: 0.4rem; }
     /* Vega tag inside ramen cards (absolute position like bestseller) */
     .ramen-img-wrap .vega-tag {
       position: absolute;
@@ -277,21 +259,7 @@
       z-index: 2;
     }
 
-    /* ── BESTSELLER TAG ── */
-    .bestseller-tag {
-      position: absolute;
-      top: 12px;
-      right: 12px;
-      background: var(--gold2);
-      color: #0c0a07;
-      font-size: 0.65rem;
-      font-weight: 500;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      padding: 5px 10px;
-      border-radius: 2px;
-      z-index: 2;
-    }
+    /* ── BESTSELLER TAG ── (look comes from css/style.css) */
     .card-logo {
       position: absolute;
       top: 12px;
@@ -630,7 +598,7 @@
 
   <!-- NAV -->
   <nav class="site-nav">
-    <a href="/" class="nav-logo"><span>☽</span> Tsukimi</a>
+    <a href="/" class="nav-logo"><span class="moon-mark" aria-hidden="true"></span> Tsukimi</a>
     <button class="hamburger" id="nav-toggle-btn" aria-label="Menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
     <ul class="nav-links">
       <li><a href="/" data-i18n="nav.home">Home</a></li>
@@ -659,7 +627,7 @@
   </div>
 
   <!-- HERO -->
-  <div class="menu-sections-wrap" style="position:relative;">
+  <div class="menu-sections-wrap" style="position:relative;overflow-x:clip;">
     <img src="images/wolk2-nobg.png" aria-hidden="true" style="position:absolute;left:-80px;top:40px;width:35%;opacity:0.18;pointer-events:none;z-index:0;">
     <img src="images/wolk3-nobg.png" aria-hidden="true" style="position:absolute;right:-80px;top:60px;width:30%;opacity:0.18;transform:scaleX(-1);pointer-events:none;z-index:0;">
     <img src="images/wolk4-nobg.png" aria-hidden="true" style="position:absolute;left:-60px;top:500px;width:28%;opacity:0.12;pointer-events:none;z-index:0;">
