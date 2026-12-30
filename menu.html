@@ -30,7 +30,6 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <style>
     /* ── MENU PAGE OVERRIDES ── */
@@ -39,18 +38,17 @@
     /* ── CUSTOM SCROLLBAR ── */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: #0e0906; }
-    ::-webkit-scrollbar-thumb { background: rgba(200,168,75,0.4); border-radius: 3px; }
-    ::-webkit-scrollbar-thumb:hover { background: rgba(200,168,75,0.7); }
+    ::-webkit-scrollbar-thumb { background: rgba(212,148,58,0.4); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(212,148,58,0.7); }
     :root {
       --bg-card:   #141109;
       --bg-hover:  #1c1710;
       --cream:     #f0e6cc;
       --cream-dim: #a89878;
-      --gold2:     #c8a84b;
-      --gold2-dim: #7a6428;
-      --divider:   rgba(200, 168, 75, 0.35);
-      --card-border: rgba(200, 168, 75, 0.18);
-      --sans:      'DM Sans', sans-serif;
+      --gold2:     var(--gold);
+      --gold2-dim: #7a5524;
+      --divider:   rgba(212,148,58, 0.35);
+      --card-border: rgba(212,148,58, 0.18);
     }
 
     /* ── STICKY CATEGORY BAR ── */
@@ -166,7 +164,7 @@
       justify-content: space-between;
       align-items: baseline;
       padding: 0.35rem 0;
-      border-bottom: 0.5px solid rgba(200,168,75,0.08);
+      border-bottom: 0.5px solid rgba(212,148,58,0.08);
       gap: 0.5rem;
     }
     .drink-name {
@@ -452,7 +450,7 @@
     }
     .item-row:hover {
       background: var(--bg-hover);
-      border-color: rgba(200,168,75,0.35);
+      border-color: rgba(212,148,58,0.35);
     }
     .item-thumb {
       width: 120px;
@@ -468,14 +466,14 @@
       height: 120px;
       flex-shrink: 0;
       border-radius: 2px;
-      background: rgba(200,168,75,0.04);
+      background: rgba(212,148,58,0.04);
       border: 0.5px solid var(--card-border);
       display: flex;
       align-items: center;
       justify-content: center;
       font-family: var(--font-head);
       font-size: 1.6rem;
-      color: rgba(200,168,75,0.18);
+      color: rgba(212,148,58,0.18);
     }
     .item-text { flex: 1; min-width: 0; }
     .item-name {
@@ -520,7 +518,7 @@
     .extra-row:hover {
       background: var(--bg-hover);
       color: var(--cream);
-      border-color: rgba(200,168,75,0.35);
+      border-color: rgba(212,148,58,0.35);
     }
     .extra-price {
       font-family: var(--font-head);
@@ -618,7 +616,7 @@
 
   <!-- CATEGORY BAR -->
   <div class="cat-bar">
-    <img src="images/tsukimi_ramen_logo_transparant.png" alt="Tsukimi Ramen" class="cat-bar-logo">
+    <img src="images/tsukimi_ramen_logo_transparant.webp" alt="Tsukimi Ramen" class="cat-bar-logo">
     <a href="#ramen" class="active"><span data-i18n="menu.ramenCat">Ramen</span> <span class="cat-bar-jp">ラーメン</span></a>
     <a href="#sides"><span data-i18n="menu.sidesCat">Sides</span> <span class="cat-bar-jp">サイド</span></a>
     <a href="#fried"><span data-i18n="menu.friedCat">Fried</span> <span class="cat-bar-jp">揚げ物</span></a>
@@ -628,10 +626,10 @@
 
   <!-- HERO -->
   <div class="menu-sections-wrap" style="position:relative;overflow-x:clip;">
-    <img src="images/wolk2-nobg.png" aria-hidden="true" style="position:absolute;left:-80px;top:40px;width:35%;opacity:0.18;pointer-events:none;z-index:0;">
-    <img src="images/wolk3-nobg.png" aria-hidden="true" style="position:absolute;right:-80px;top:60px;width:30%;opacity:0.18;transform:scaleX(-1);pointer-events:none;z-index:0;">
-    <img src="images/wolk4-nobg.png" aria-hidden="true" style="position:absolute;left:-60px;top:500px;width:28%;opacity:0.12;pointer-events:none;z-index:0;">
-    <img src="images/wolk2-nobg.png" aria-hidden="true" style="position:absolute;right:-60px;top:700px;width:30%;opacity:0.12;transform:scaleX(-1);pointer-events:none;z-index:0;">
+    <img src="images/wolk2-nobg.webp" aria-hidden="true" style="position:absolute;left:-80px;top:40px;width:35%;opacity:0.18;pointer-events:none;z-index:0;">
+    <img src="images/wolk3-nobg.webp" aria-hidden="true" style="position:absolute;right:-80px;top:60px;width:30%;opacity:0.18;transform:scaleX(-1);pointer-events:none;z-index:0;">
+    <img src="images/wolk4-nobg.webp" aria-hidden="true" style="position:absolute;left:-60px;top:500px;width:28%;opacity:0.12;pointer-events:none;z-index:0;">
+    <img src="images/wolk2-nobg.webp" aria-hidden="true" style="position:absolute;right:-60px;top:700px;width:30%;opacity:0.12;transform:scaleX(-1);pointer-events:none;z-index:0;">
 
   <!-- RAMEN -->
   <section id="ramen" class="menu-section">
@@ -645,7 +643,7 @@
 
       <div class="ramen-card ramen-card--featured">
         <div class="ramen-img-wrap">
-          <img class="dish-img" src="images/tsukimi-special-ramen.png" alt="Tsukimi Ramen Special" loading="lazy" style="padding:0;">
+          <img class="dish-img" src="images/tsukimi-special-ramen.webp" alt="Tsukimi Ramen Special" loading="lazy" style="padding:0;">
           <div class="card-gold-line"></div>
         </div>
         <div class="ramen-content">
@@ -663,7 +661,7 @@
           <h3 class="dish-name" data-i18n="ramen.tonkotsu.name">Tonkotsu Ramen</h3>
         </div>
         <div class="ramen-img-wrap">
-          <img class="dish-img" src="images/pork-bone-ramen-nobg.png" alt="Tonkotsu Ramen" loading="lazy" style="padding:0;">
+          <img class="dish-img" src="images/pork-bone-ramen-nobg.webp" alt="Tonkotsu Ramen" loading="lazy" style="padding:0;">
           <div class="card-gold-line"></div>
         </div>
         <div class="ramen-info">
@@ -678,7 +676,7 @@
           <h3 class="dish-name" data-i18n="ramen.paitan.name">Paitan Chicken Ramen</h3>
         </div>
         <div class="ramen-img-wrap">
-          <img class="dish-img" src="images/chicken-ramen-nobg.png" alt="Paitan Chicken Ramen" loading="lazy">
+          <img class="dish-img" src="images/chicken-ramen-nobg.webp" alt="Paitan Chicken Ramen" loading="lazy">
           <div class="card-gold-line"></div>
         </div>
         <div class="ramen-info">
@@ -693,7 +691,7 @@
           <h3 class="dish-name" data-i18n="ramen.seafood.name">Seafood Ramen</h3>
         </div>
         <div class="ramen-img-wrap">
-          <img class="dish-img" src="images/seafood-ramen.png" alt="Seafood Ramen" loading="lazy">
+          <img class="dish-img" src="images/seafood-ramen.webp" alt="Seafood Ramen" loading="lazy">
           <div class="card-gold-line"></div>
         </div>
         <div class="ramen-info">
@@ -708,7 +706,7 @@
           <h3 class="dish-name" data-i18n="ramen.vegmiso.name">Vegetable Miso Ramen</h3>
         </div>
         <div class="ramen-img-wrap">
-          <img class="dish-img" src="images/vegetarian-ramen-nobg.png" alt="Vegetable Miso Ramen" loading="lazy">
+          <img class="dish-img" src="images/vegetarian-ramen-nobg.webp" alt="Vegetable Miso Ramen" loading="lazy">
           <div class="card-gold-line"></div>
           <span class="vega-tag">Vega</span>
         </div>
@@ -732,21 +730,21 @@
 
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/seaweed-salad-nobg.png" alt="Seaweed salad" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5) translateY(8%);">
+          <img src="images/seaweed-salad-nobg.webp" alt="Seaweed salad" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5) translateY(8%);">
         </div>
         <div class="item-text"><span class="item-name" data-i18n="sides.seaweed">Seasoned seaweed salad</span><span class="vega-tag">Vega</span></div>
         <span class="item-price">€7.95</span>
       </div>
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/edamame-nobg.png" alt="Edamame" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5) translateY(8%);">
+          <img src="images/edamame-nobg.webp" alt="Edamame" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5) translateY(8%);">
         </div>
         <div class="item-text"><span class="item-name" data-i18n="sides.edamame">Edamame</span><span class="vega-tag">Vega</span></div>
         <span class="item-price">€7.50</span>
       </div>
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/kimchi-nobg.png" alt="Kimchi" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
+          <img src="images/kimchi-nobg.webp" alt="Kimchi" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
         </div>
         <div class="item-text">
           <span class="item-name" data-i18n="sides.kimchi">Kimchi</span><span class="vega-tag">Vega</span>
@@ -756,7 +754,7 @@
       </div>
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/dumplings-nobg.png" alt="Dumplings" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
+          <img src="images/dumplings-nobg.webp" alt="Dumplings" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
         </div>
         <div class="item-text">
           <span class="item-name" data-i18n="sides.dumplings">Pan-fried chicken dumplings</span>
@@ -766,7 +764,7 @@
       </div>
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/gyoza-nobg.png" alt="Gyoza" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
+          <img src="images/gyoza-nobg.webp" alt="Gyoza" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
         </div>
         <div class="item-text">
           <span class="item-name" data-i18n="sides.gyoza">Pan-fried vegetable gyoza</span><span class="vega-tag">Vega</span>
@@ -776,7 +774,7 @@
       </div>
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/pancake-sticks-nobg.png" alt="Pancake sticks" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
+          <img src="images/pancake-sticks-nobg.webp" alt="Pancake sticks" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
         </div>
         <div class="item-text">
           <span class="item-name" data-i18n="sides.pancake">Japanese savory pancake sticks</span>
@@ -799,7 +797,7 @@
 
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/octopus-balls-nobg.png" alt="Octopus balls" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
+          <img src="images/octopus-balls-nobg.webp" alt="Octopus balls" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
         </div>
         <div class="item-text">
           <span class="item-name" data-i18n="fried.takoyaki">Takoyaki (octopus fritters)</span>
@@ -809,7 +807,7 @@
       </div>
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/fried-chicken-nobg.png" alt="Fried chicken" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
+          <img src="images/fried-chicken-nobg.webp" alt="Fried chicken" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
         </div>
         <div class="item-text">
           <span class="item-name" data-i18n="fried.chicken">Japanese fried chicken</span>
@@ -819,7 +817,7 @@
       </div>
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/spring-rolls-nobg.png" alt="Spring rolls" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
+          <img src="images/spring-rolls-nobg.webp" alt="Spring rolls" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
         </div>
         <div class="item-text">
           <span class="item-name" data-i18n="fried.spring">Spring rolls</span>
@@ -829,7 +827,7 @@
       </div>
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/fried-shrimp-nobg.png" alt="Fried shrimp" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
+          <img src="images/fried-shrimp-nobg.webp" alt="Fried shrimp" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
         </div>
         <div class="item-text">
           <span class="item-name" data-i18n="fried.shrimp">Ebifry / fried shrimp</span>
@@ -839,7 +837,7 @@
       </div>
       <div class="item-row">
         <div style="width:120px;height:120px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/chicken-onion-skewers-nobg.png" alt="Chicken skewers" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
+          <img src="images/chicken-onion-skewers-nobg.webp" alt="Chicken skewers" loading="lazy" style="width:120px;height:120px;object-fit:contain;transform:scale(1.5);">
         </div>
         <div class="item-text">
           <span class="item-name" data-i18n="fried.skewers">Chicken onion skewers</span>
@@ -862,14 +860,14 @@
 
       <div class="item-row">
         <div style="width:155px;height:155px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/dango-sticks-nobg.png" alt="Dango sticks" loading="lazy" style="width:155px;height:155px;object-fit:contain;transform:scale(1.4) translateY(-5%) translateX(10%);">
+          <img src="images/dango-sticks-nobg.webp" alt="Dango sticks" loading="lazy" style="width:155px;height:155px;object-fit:contain;transform:scale(1.4) translateY(-5%) translateX(10%);">
         </div>
         <div class="item-text"><span class="item-name" data-i18n="dessert.dango">Dango sticks</span></div>
         <span class="item-price">€7.95</span>
       </div>
       <div class="item-row">
         <div style="width:155px;height:155px;flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-          <img src="images/ice-cream-nobg.png" alt="Mochi ice cream" loading="lazy" style="width:155px;height:155px;object-fit:contain;transform:scale(1.9) translateY(10%) translateX(10%);">
+          <img src="images/ice-cream-nobg.webp" alt="Mochi ice cream" loading="lazy" style="width:155px;height:155px;object-fit:contain;transform:scale(1.9) translateY(10%) translateX(10%);">
         </div>
         <div class="item-text"><span class="item-name" data-i18n="dessert.mochi">Mochi ice cream</span></div>
         <span class="item-price">€6.95</span>
@@ -886,8 +884,8 @@
     <div class="section-rule"></div>
     <p style="color: var(--cream-dim); font-size: 0.92rem; line-height: 1.7; margin-bottom: 2rem; max-width: 520px;" data-i18n="fullmenu.desc">View our complete menu — including drinks, extra toppings and sauces — as a PDF.</p>
     <a href="tsukimifotos/Menu nieuw.pdf" target="_blank" rel="noopener"
-       style="display: inline-flex; align-items: center; gap: 0.6rem; background: #c8a84b; color: #0c0a07; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.85rem 2rem; border-radius: 2px; text-decoration: none; transition: background 0.2s;"
-       onmouseover="this.style.background='#d4b85a'" onmouseout="this.style.background='#c8a84b'"
+       style="display: inline-flex; align-items: center; gap: 0.6rem; background: #d4943a; color: #0c0a07; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.85rem 2rem; border-radius: 2px; text-decoration: none; transition: background 0.2s;"
+       onmouseover="this.style.background='#d4b85a'" onmouseout="this.style.background='#d4943a'"
        data-i18n="fullmenu.btn">
       View Full Menu (PDF)
     </a>
@@ -899,7 +897,7 @@
   <footer class="site-footer">
     <div class="footer-bg-kanji" aria-hidden="true">月見</div>
     <div class="footer-moon" aria-hidden="true"></div>
-    <div class="footer-logo"><img src="images/tsukimi_ramen_logo_transparant.png" alt="Tsukimi Ramen"></div>
+    <div class="footer-logo"><img src="images/tsukimi_ramen_logo_transparant.webp" alt="Tsukimi Ramen"></div>
     <div class="footer-links">
       <a href="https://www.instagram.com/tsukimi_ramen" target="_blank" rel="noopener">@tsukimi_ramen</a>
       <a href="/menu" data-i18n="footer.menu">Menu</a>
@@ -910,9 +908,9 @@
       Damrak 45, Floor 1 · Amsterdam<br>
       Open daily 09:00 – 23:00 · <a href="tel:+31643682172">06 43 68 21 72</a> · <a href="mailto:tsukimiramen@gmail.com">tsukimiramen@gmail.com</a>
     </div>
-    <div class="footer-copy">© 2026 Tsukimi Ramen</div>
+    <div class="footer-copy">© <span class="js-year">2026</span> Tsukimi Ramen</div>
     <div class="footer-powered">Powered by <a href="https://nicknamee.github.io" target="_blank" rel="noopener">Howie</a></div>
-    <img src="images/footer-dak.png" aria-hidden="true" style="position:absolute;bottom:0;left:0;width:100%;display:block;opacity:0.8;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom, black 40%, transparent 100%);mask-image:linear-gradient(to bottom, black 40%, transparent 100%);">
+    <img src="images/footer-dak.webp" aria-hidden="true" style="position:absolute;bottom:0;left:0;width:100%;display:block;opacity:0.8;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom, black 40%, transparent 100%);mask-image:linear-gradient(to bottom, black 40%, transparent 100%);">
   </footer>
 
   <script src="js/i18n.js"></script>

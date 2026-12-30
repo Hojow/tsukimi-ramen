@@ -45,6 +45,8 @@
       'reserve.group': 'Large group? <a href="tel:+31643682172">Call us on 06 43 68 21 72</a> and we\'ll arrange it for you.',
 
       /* Index – Location */
+      'reviews.label': 'What guests say',
+      'reviews.heading': 'Loved by our guests',
       'location.label': 'Find us',
       'location.heading': "We're <em>upstairs</em>",
       'location.desc': 'Located above At James on Damrak 45, floor 1.<br>Step upstairs and discover Tsukimi Ramen.',
@@ -234,6 +236,8 @@
       'reserve.group': 'Grote groep? <a href="tel:+31643682172">Bel ons op 06 43 68 21 72</a> en we regelen het voor je.',
 
       /* Index – Location */
+      'reviews.label': 'Wat gasten zeggen',
+      'reviews.heading': 'Geliefd bij onze gasten',
       'location.label': 'Vind ons',
       'location.heading': 'Wij zitten <em>boven</em>',
       'location.desc': 'Gelegen boven At James op Damrak 45, eerste verdieping.<br>Loop naar boven en ontdek Tsukimi Ramen.',
@@ -423,6 +427,8 @@
       'reserve.group': '\u5927\u4eba\u6570\u306e\u30b0\u30eb\u30fc\u30d7\u306f\uff1f<a href="tel:+31643682172">06 43 68 21 72</a>\u307e\u3067\u304a\u96fb\u8a71\u304f\u3060\u3055\u3044\u3002',
 
       /* Index – Location */
+      'reviews.label': '\u304a\u5ba2\u69d8\u306e\u58f0',
+      'reviews.heading': '\u307f\u306a\u3055\u307e\u306b\u611b\u3055\u308c\u3066',
       'location.label': '\u30a2\u30af\u30bb\u30b9',
       'location.heading': 'ラーメン屋は一階にございます',
       'location.desc': '\u30c0\u30e0\u30e9\u30af45\u756a\u5730\u306eAt James\u306e\u4e0a\u30011\u968e\u306b\u3054\u3056\u3044\u307e\u3059\u3002<br>\u968e\u6bb5\u3092\u4e0a\u304c\u3063\u3066\u30c4\u30ad\u30df\u30e9\u30fc\u30e1\u30f3\u3092\u304a\u697d\u3057\u307f\u304f\u3060\u3055\u3044\u3002',
@@ -629,3 +635,6 @@
     init();
   }
 })();
+
+/* Footer year stays current */
+document.querySelectorAll(".js-year").forEach(function (el) { el.textContent = new Date().getFullYear(); });

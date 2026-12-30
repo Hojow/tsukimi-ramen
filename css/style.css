@@ -108,9 +108,9 @@ h2 em, h3 em {
   color: #1a1207;
 }
 .btn-red:hover {
-  background: #c8a84b;
+  background: var(--gold-light);
   transform: translateY(-2px);
-  box-shadow: 0 8px 32px rgba(200, 168, 75, 0.4);
+  box-shadow: 0 8px 32px var(--gold-glow);
 }
 
 /* --- Scroll reveal animations --- */
@@ -156,6 +156,9 @@ h2 em, h3 em {
   color: var(--gold);
   margin-bottom: 16px;
 }
+
+/* Decorative clouds/lanterns may hang over the edge; never let them widen the page */
+main, footer { overflow-x: clip; }
 
 /* =============================================
    NAVIGATION
@@ -1252,11 +1255,14 @@ img[src*="wolk"] {
     text-align: center;
   }
   .site-nav.nav-open .nav-links { display: flex; }
-  /* Lang switcher always visible next to hamburger */
+  /* Logo left; language switcher + hamburger grouped on the right */
+  .site-nav { padding: 0 20px; }
   .lang-switcher {
     display: flex;
-    margin-left: 0;
+    margin-left: auto;
+    margin-right: 16px;
   }
+  .hamburger { order: 3; }
 
   .section { padding: 60px 20px; }
   .section-full { padding: 60px 20px; }
@@ -1734,4 +1740,61 @@ img[src*="wolk"] {
     grid-template-columns: 1fr;
     gap: 0;
   }
+}
+
+/* =============================================
+   REVIEWS
+   ============================================= */
+.reviews[hidden] { display: none; }
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1080px;
+  margin: 40px auto 0;
+  text-align: left;
+}
+.review-card {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px 26px;
+  background: var(--surface);
+  border: 1px solid var(--gold-border);
+  border-radius: 2px;
+  transition: border-color 0.3s, transform 0.3s;
+}
+.review-card:hover { border-color: rgba(212, 148, 58, 0.45); transform: translateY(-2px); }
+.review-stars { color: var(--gold); letter-spacing: 3px; font-size: 0.8rem; }
+.review-quote {
+  margin: 0;
+  flex: 1;
+  font-family: var(--font-head);
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+.review-quote::before { content: '\201C'; color: var(--gold); margin-right: 2px; }
+.review-quote::after { content: '\201D'; color: var(--gold); margin-left: 2px; }
+.review-author {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.7rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.review-name { color: var(--gold-light); }
+.review-source { margin-left: auto; padding-left: 12px; }
+@media (max-width: 900px) {
+  .review-grid { grid-template-columns: 1fr; max-width: 520px; }
+}
+
+/* Very small phones: make logo, languages and menu button fit on one line */
+@media (max-width: 380px) {
+  .site-nav { padding: 0 14px; }
+  .nav-logo { font-size: 0.95rem; letter-spacing: 2px; gap: 6px; }
+  .lang-switcher { margin-right: 10px; gap: 2px; }
 }
