@@ -551,11 +551,12 @@ img[src*="wolk"] {
   padding: 14px 28px;
 }
 .hero-hours {
+  white-space: pre-line;
   font-size: 0.7rem;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--muted);
-  line-height: 1;
+  line-height: 1.8;
 }
 
 /* Scroll arrow */
