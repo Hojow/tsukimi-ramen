@@ -18,7 +18,7 @@
       'hero.address': 'Damrak 45 · Floor 1<br>Amsterdam',
       'hero.reserveBtn': 'Reserve a table',
       'hero.viewMenu': 'View Menu',
-      'hero.hours': 'Open daily · 09:00 – 23:00',
+      'hero.hours': 'Mon\u2013Fri 10:00 \u2013 23:00\nSat\u2013Sun 09:00 \u2013 23:00',
 
       /* Index – Menu preview */
       'menuPreview.label': "A taste of what's upstairs",
@@ -53,7 +53,7 @@
       'location.addrKey': 'Address',
       'location.addrVal': 'Damrak 45, Floor 1, Amsterdam',
       'location.hoursKey': 'Hours',
-      'location.hoursVal': '09:00 \u2013 23:00 daily',
+      'location.hoursVal': 'Mon\u2013Fri 10:00 \u2013 23:00 · Sat\u2013Sun 09:00 \u2013 23:00',
       'location.phoneKey': 'Phone',
       'location.emailKey': 'Email',
       'location.note': "<strong>Look for At James on Damrak 45</strong> \u2014 we're on the first floor. Take the stairs up and you'll find us.",
@@ -209,7 +209,7 @@
       'hero.address': 'Damrak 45 · Eerste verdieping<br>Amsterdam',
       'hero.reserveBtn': 'Reserveer een tafel',
       'hero.viewMenu': 'Bekijk menu',
-      'hero.hours': 'Dagelijks open · 09:00 \u2013 23:00',
+      'hero.hours': 'Ma\u2013vr 10:00 \u2013 23:00\nZa\u2013zo 09:00 \u2013 23:00',
 
       /* Index – Menu preview */
       'menuPreview.label': 'Een voorproefje van boven',
@@ -244,7 +244,7 @@
       'location.addrKey': 'Adres',
       'location.addrVal': 'Damrak 45, Eerste verdieping, Amsterdam',
       'location.hoursKey': 'Openingstijden',
-      'location.hoursVal': '09:00 \u2013 23:00 dagelijks',
+      'location.hoursVal': 'Ma\u2013vr 10:00 \u2013 23:00 · Za\u2013zo 09:00 \u2013 23:00',
       'location.phoneKey': 'Telefoon',
       'location.emailKey': 'E-mail',
       'location.note': '<strong>Zoek naar At James op Damrak 45</strong> \u2014 wij zitten op de eerste verdieping. Neem de trap omhoog en je vindt ons.',
@@ -400,7 +400,7 @@
       'hero.address': '\u30c0\u30e0\u30e9\u30af45\u756a\u5730\u30fb1\u968e<br>\u30a2\u30e0\u30b9\u30c6\u30eb\u30c0\u30e0',
       'hero.reserveBtn': '\u30c6\u30fc\u30d6\u30eb\u3092\u4e88\u7d04\u3059\u308b',
       'hero.viewMenu': '\u30e1\u30cb\u30e5\u30fc\u3092\u898b\u308b',
-      'hero.hours': '\u6bce\u65e5\u55b6\u696d · 09:00 \u2013 23:00',
+      'hero.hours': '\u5e73\u65e5 10:00 \u2013 23:00\n\u571f\u65e5 09:00 \u2013 23:00',
 
       /* Index – Menu preview */
       'menuPreview.label': '上階の味をどうぞ',
@@ -435,7 +435,7 @@
       'location.addrKey': '\u4f4f\u6240',
       'location.addrVal': '\u30c0\u30e0\u30e9\u30af45\u756a\u5730\u30fb1\u968e\u3001\u30a2\u30e0\u30b9\u30c6\u30eb\u30c0\u30e0',
       'location.hoursKey': '\u55b6\u696d\u6642\u9593',
-      'location.hoursVal': '\u6bce\u65e5 09:00 \u2013 23:00',
+      'location.hoursVal': '\u5e73\u65e5 10:00 \u2013 23:00 · \u571f\u65e5 09:00 \u2013 23:00',
       'location.phoneKey': '\u96fb\u8a71',
       'location.emailKey': '\u30e1\u30fc\u30eb',
       'location.note': '<strong>\u30c0\u30e0\u30e9\u30af45\u756a\u5730\u306eAt James\u3092\u304a\u63a2\u3057\u304f\u3060\u3055\u3044</strong> \u2014 1\u968e\u306b\u3054\u3056\u3044\u307e\u3059\u3002\u968e\u6bb5\u3092\u4e0a\u304c\u308b\u3068\u3059\u3050\u898b\u3064\u304b\u308a\u307e\u3059\u3002',
