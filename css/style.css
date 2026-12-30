@@ -1745,6 +1745,7 @@ img[src*="wolk"] {
 /* =============================================
    REVIEWS
    ============================================= */
+.section-center.reviews { max-width: 1128px; }
 .reviews[hidden] { display: none; }
 .review-grid {
   display: grid;
@@ -1767,6 +1768,7 @@ img[src*="wolk"] {
 }
 .review-card:hover { border-color: rgba(212, 148, 58, 0.45); transform: translateY(-2px); }
 .review-stars { color: var(--gold); letter-spacing: 3px; font-size: 0.8rem; }
+.review-stars .star-off { color: var(--gold-border); }
 .review-quote {
   margin: 0;
   flex: 1;
@@ -1786,7 +1788,7 @@ img[src*="wolk"] {
   text-transform: uppercase;
   color: var(--muted);
 }
-.review-name { color: var(--gold-light); }
+.review-name { color: var(--gold-light); white-space: nowrap; }
 .review-source { margin-left: auto; padding-left: 12px; }
 @media (max-width: 900px) {
   .review-grid { grid-template-columns: 1fr; max-width: 520px; }
